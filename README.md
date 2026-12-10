@@ -30,15 +30,15 @@ There is **no config file** and almost no options. It decides things for you.
 
 ## Install ifhai
 
-With [ifhx](https://github.com/Disc0wd/ifhx): `ifhx install ifhai`. Or download the release binary:
+With [ifhx](https://github.com/olliehaze/ifhx): `ifhx install ifhai`. Or download the release binary:
 
 ```bash
-curl -fsSLO https://github.com/Disc0wd/ifhai/releases/latest/download/ifhai-x86_64-linux
-curl -fsSL  https://github.com/Disc0wd/ifhai/releases/latest/download/ifhai-x86_64-linux.sha256 | sha256sum -c -
+curl -fsSLO https://github.com/olliehaze/ifhai/releases/latest/download/ifhai-x86_64-linux
+curl -fsSL  https://github.com/olliehaze/ifhai/releases/latest/download/ifhai-x86_64-linux.sha256 | sha256sum -c -
 install -Dm755 ifhai-x86_64-linux ~/.local/bin/ifhai
 ```
 
-Or build it: `cargo install --git https://github.com/Disc0wd/ifhai`.
+Or build it: `cargo install --git https://github.com/olliehaze/ifhai`.
 
 ## Commands
 

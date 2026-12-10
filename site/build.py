@@ -10,7 +10,7 @@ site = os.path.join(root, "site")
 page = (
     open(os.path.join(site, "template.html")).read()
     .replace("@@CSS@@", open(os.path.join(site, "style.css")).read())
-    .replace("@@REPO@@", "https://github.com/Disc0wd/ifhai")
+    .replace("@@REPO@@", "https://github.com/olliehaze/ifhai")
 )
 assert "@@" not in page
 os.makedirs(os.path.join(root, "docs"), exist_ok=True)
